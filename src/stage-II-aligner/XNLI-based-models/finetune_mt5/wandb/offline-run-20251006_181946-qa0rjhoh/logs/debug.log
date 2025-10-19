@@ -1,0 +1,23 @@
+2025-10-06 18:19:46,458 INFO    MainThread:12708 [wandb_setup.py:_flush():81] Current SDK version is 0.22.0
+2025-10-06 18:19:46,458 INFO    MainThread:12708 [wandb_setup.py:_flush():81] Configure stats pid to 12708
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_setup.py:_flush():81] Loading settings from C:\Users\USER\.config\wandb\settings
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_setup.py:_flush():81] Loading settings from C:\Users\USER\Desktop\XAllign\XAlign\src\stage-II-aligner\XNLI-based-models\finetune_mt5\wandb\settings
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_init.py:setup_run_log_directory():686] Logging user logs to .\wandb\offline-run-20251006_181946-qa0rjhoh\logs\debug.log
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to .\wandb\offline-run-20251006_181946-qa0rjhoh\logs\debug-internal.log
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_init.py:init():813] calling init triggers
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'checkpoint_path': './checkpoints/mt5_stage2_small/', 'dataset_path': 'C:/Users/USER/Desktop/XAllign/XAlign/datasets/v1.0/v1.0', 'lang': [], 'gpus': 1, 'epochs': 5, 'batch_size': 4, 'learning_rate': 0.001, 'clip_grad_norm': 0.0, 'weight_decay': 0.01, 'dropout_rate': 0.1, 'enable_scheduler': False, 'warmup_steps': 0.01, 'max_seq_len': 200, 'train_dataset_count': 0, 'val_dataset_count': 0, 'online_mode': 0, 'model_name': 'google/mt5-small', 'use_pretrained': 1, 'fp16': 0, 'logger_exp_name': 'google-mt5-small-5-0.001', '_wandb': {}}
+2025-10-06 18:19:46,459 INFO    MainThread:12708 [wandb_init.py:init():861] starting backend
+2025-10-06 18:19:48,994 INFO    MainThread:12708 [wandb_init.py:init():864] sending inform_init request
+2025-10-06 18:19:49,056 INFO    MainThread:12708 [wandb_init.py:init():872] backend started and connected
+2025-10-06 18:19:49,060 INFO    MainThread:12708 [wandb_init.py:init():942] updated telemetry
+2025-10-06 18:19:49,129 INFO    MainThread:12708 [wandb_init.py:init():966] communicating run to backend with 90.0 second timeout
+2025-10-06 18:19:49,674 INFO    MainThread:12708 [wandb_init.py:init():1017] starting run threads in backend
+2025-10-06 18:19:50,036 INFO    MainThread:12708 [wandb_run.py:_console_start():2506] atexit reg
+2025-10-06 18:19:50,036 INFO    MainThread:12708 [wandb_run.py:_redirect():2354] redirect: wrap_raw
+2025-10-06 18:19:50,037 INFO    MainThread:12708 [wandb_run.py:_redirect():2423] Wrapping output streams.
+2025-10-06 18:19:50,037 INFO    MainThread:12708 [wandb_run.py:_redirect():2446] Redirects installed.
+2025-10-06 18:19:50,042 INFO    MainThread:12708 [wandb_init.py:init():1057] run started, returning control to user process
+2025-10-06 18:20:45,672 INFO    wandb-AsyncioManager-main:12708 [service_client.py:_forward_responses():84] Reached EOF.
+2025-10-06 18:20:45,677 INFO    wandb-AsyncioManager-main:12708 [mailbox.py:close():137] Closing mailbox, abandoning 0 handles.

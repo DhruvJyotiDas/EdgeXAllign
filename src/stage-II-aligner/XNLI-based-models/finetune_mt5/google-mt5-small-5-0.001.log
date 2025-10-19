@@ -1,0 +1,169 @@
+10/06/2025 06:30:27 PM [INFO] 
+command line argument captured ..
+10/06/2025 06:30:27 PM [INFO] ------------------------------------------------------------
+10/06/2025 06:30:27 PM [INFO] checkpoint_path - ./checkpoints/mt5_stage2_small/
+10/06/2025 06:30:27 PM [INFO] dataset_path - C:/Users/USER/Desktop/XAllign/XAlign/datasets/v1.0/v1.0
+10/06/2025 06:30:27 PM [INFO] lang - []
+10/06/2025 06:30:27 PM [INFO] gpus - 1
+10/06/2025 06:30:27 PM [INFO] epochs - 5
+10/06/2025 06:30:27 PM [INFO] batch_size - 4
+10/06/2025 06:30:27 PM [INFO] learning_rate - 0.001
+10/06/2025 06:30:27 PM [INFO] clip_grad_norm - 0.0
+10/06/2025 06:30:27 PM [INFO] weight_decay - 0.01
+10/06/2025 06:30:27 PM [INFO] dropout_rate - 0.1
+10/06/2025 06:30:27 PM [INFO] enable_scheduler - False
+10/06/2025 06:30:27 PM [INFO] warmup_steps - 0.01
+10/06/2025 06:30:27 PM [INFO] max_seq_len - 200
+10/06/2025 06:30:27 PM [INFO] train_dataset_count - 0
+10/06/2025 06:30:27 PM [INFO] val_dataset_count - 0
+10/06/2025 06:30:27 PM [INFO] online_mode - 0
+10/06/2025 06:30:27 PM [INFO] model_name - google/mt5-small
+10/06/2025 06:30:27 PM [INFO] use_pretrained - 1
+10/06/2025 06:30:27 PM [INFO] fp16 - 0
+10/06/2025 06:30:27 PM [INFO] logger_exp_name - google-mt5-small-5-0.001
+10/06/2025 06:30:27 PM [INFO] ------------------------------------------------------------
+10/06/2025 06:30:27 PM [DEBUG] initiating training process...
+10/06/2025 06:30:53 PM [DEBUG] ModelWrapper(
+  (model): MT5ForConditionalGeneration(
+    (shared): Embedding(250112, 512)
+    (encoder): MT5Stack(
+      (embed_tokens): Embedding(250112, 512)
+      (block): ModuleList(
+        (0): MT5Block(
+          (layer): ModuleList(
+            (0): MT5LayerSelfAttention(
+              (SelfAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+                (relative_attention_bias): Embedding(32, 6)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (1): MT5LayerFF(
+              (DenseReluDense): MT5DenseGatedActDense(
+                (wi_0): Linear(in_features=512, out_features=1024, bias=False)
+                (wi_1): Linear(in_features=512, out_features=1024, bias=False)
+                (wo): Linear(in_features=1024, out_features=512, bias=False)
+                (dropout): Dropout(p=0.1, inplace=False)
+                (act): NewGELUActivation()
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+          )
+        )
+        (1-7): 7 x MT5Block(
+          (layer): ModuleList(
+            (0): MT5LayerSelfAttention(
+              (SelfAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (1): MT5LayerFF(
+              (DenseReluDense): MT5DenseGatedActDense(
+                (wi_0): Linear(in_features=512, out_features=1024, bias=False)
+                (wi_1): Linear(in_features=512, out_features=1024, bias=False)
+                (wo): Linear(in_features=1024, out_features=512, bias=False)
+                (dropout): Dropout(p=0.1, inplace=False)
+                (act): NewGELUActivation()
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+          )
+        )
+      )
+      (final_layer_norm): MT5LayerNorm()
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+    (decoder): MT5Stack(
+      (embed_tokens): Embedding(250112, 512)
+      (block): ModuleList(
+        (0): MT5Block(
+          (layer): ModuleList(
+            (0): MT5LayerSelfAttention(
+              (SelfAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+                (relative_attention_bias): Embedding(32, 6)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (1): MT5LayerCrossAttention(
+              (EncDecAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (2): MT5LayerFF(
+              (DenseReluDense): MT5DenseGatedActDense(
+                (wi_0): Linear(in_features=512, out_features=1024, bias=False)
+                (wi_1): Linear(in_features=512, out_features=1024, bias=False)
+                (wo): Linear(in_features=1024, out_features=512, bias=False)
+                (dropout): Dropout(p=0.1, inplace=False)
+                (act): NewGELUActivation()
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+          )
+        )
+        (1-7): 7 x MT5Block(
+          (layer): ModuleList(
+            (0): MT5LayerSelfAttention(
+              (SelfAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (1): MT5LayerCrossAttention(
+              (EncDecAttention): MT5Attention(
+                (q): Linear(in_features=512, out_features=384, bias=False)
+                (k): Linear(in_features=512, out_features=384, bias=False)
+                (v): Linear(in_features=512, out_features=384, bias=False)
+                (o): Linear(in_features=384, out_features=512, bias=False)
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+            (2): MT5LayerFF(
+              (DenseReluDense): MT5DenseGatedActDense(
+                (wi_0): Linear(in_features=512, out_features=1024, bias=False)
+                (wi_1): Linear(in_features=512, out_features=1024, bias=False)
+                (wo): Linear(in_features=1024, out_features=512, bias=False)
+                (dropout): Dropout(p=0.1, inplace=False)
+                (act): NewGELUActivation()
+              )
+              (layer_norm): MT5LayerNorm()
+              (dropout): Dropout(p=0.1, inplace=False)
+            )
+          )
+        )
+      )
+      (final_layer_norm): MT5LayerNorm()
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+    (lm_head): Linear(in_features=512, out_features=250112, bias=False)
+  )
+  (val_metric): MulticlassAccuracy()
+)
+10/06/2025 06:30:54 PM [INFO] Model has 300176768 trainable parameters
